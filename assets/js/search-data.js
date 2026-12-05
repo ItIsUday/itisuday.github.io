@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-3b1b-neural-networks-part-1",
+        },{id: "post-3b1b-neural-networks-part-2",
+        
+          title: "3B1B Neural Networks: Part 2",
+        
+        description: "How neural network learns",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/neural-networks-ii/";
+          
+        },
+      },{id: "post-3b1b-neural-networks-part-1",
         
           title: "3B1B Neural Networks: Part 1",
         
